@@ -1,7 +1,11 @@
 Our Project is a video game database providing similar functionality to other online media databases sites such as IMdB and Rotten Tomatos, however ours will be for video games. There will be two types of users for the website, anonymous and registered users who will be able to sign in through facebook, google, and other third party accounts. 
+We are still determining whether or not we want to include a third user, which would be for game developers. 
 
-The anonymous user will be able to access the website and register if they wish to become a registered user, which will grant them more priviledges and allow them to contribute more to the website. If they choose to remain anonymous the functionality for them will be limited to searching for different video games, checking the games information and review page, reading other users reviews, and reading other users comments. Anonymous users will not be able to contribute to the pages via comments or reviews.
+The anonymous user will be able to access the website and register if they wish to become a registered user, which will grant them more privileges and allow them to contribute more to the website. If they choose to remain anonymous the functionality for them will be limited to searching for different video games, checking the games information and review page, reading other users reviews, and reading other users comments. Anonymous users will not be able to contribute to the pages via comments or reviews.
 
-The registered user will have all the same priviledges as anonymous with the extra functionality of being able to comment and write reviews, "like" a video game, and save a list of favorites.
+The registered user will have all the same privileges as anonymous with the extra functionality of being able to comment and write reviews, "like" a video game, and save a list of favorites.
 
+The possible third user, the developer account, would be able to post updates regarding the games that particular developer is working on. Such updates could include media content such as screenshots, videos, and other information about the game.They will be able to create multiple game pages and update the content on these pages.
+
+Alternatively we may implement a second API which would most likely be Amazon or some other e-commerce site. Using this we would implement buy it now links on user's profiles when they like, or favorite games.
 
