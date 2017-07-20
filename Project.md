@@ -11,9 +11,13 @@ The possible third user, the developer account, would be able to post updates re
 
 Alternatively we may implement a second API which would most likely be Amazon or some other e-commerce site. Using this we would implement buy it now links on user's profiles when they like, or favorite games.
 
+The Game database will have a number of domain objects. Some ways the games will be categorized will be in Genres like, First Person Shooter, Horror, Platformer, RPG, Puzzle, etc. as well as by rating such as E,E10+ T, M. 
+
+As for the different types of relationships that our objects will have games will be able to many reviews and many likes, Users will be able to review, like and favorite many games, and Games can be categorized under multiple genres but only one rating.
+
 More Info:
 
-3 Potential Domain Objects-
+3 Potential Domain Objects-Reviews, Genres, Games
 
 Potential Users- Admin, Anonymous, Registered User, Registered Developer User
 
@@ -24,6 +28,5 @@ Anonymous Privileges- Search Games, Read Reviews, View comments, view media on D
 Registered User- All Anonymous Privileges + Liking and Reviewing Games, Commenting and liking other user comments, creating favorites list
 
 Registered Developer User- Create multiple game pages, update game pages, upload media content to game pages
-
 
 
