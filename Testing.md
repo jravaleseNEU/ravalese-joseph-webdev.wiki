@@ -1,6 +1,7 @@
 ****** My Heroku App is not working but my updated Home page is in the most recent release tagged "Homepage"********
 
 Link to Project Heroku App: https://omkar-joe-project-webdev.herokuapp.com  
+Link to Google Doc with Testing Instructions (Easier to read than wiki instructions): https://docs.google.com/a/husky.neu.edu/document/d/1n0obACWRhuE_qr-N39kPYD56bsmchMVSVdF8r1I6MzY/edit?usp=sharing
 
 
 Webdev Project: Testing
@@ -104,4 +105,3 @@ Instructions for user to domain object relations test: (requirements ii, iii, iv
 6.)	Navigate back to user 1 profile page using profile glyphicon in bottom right corner 
 7.)	Click green favorites button 
 8.)	The liked movie should appear in the favorites page
-
